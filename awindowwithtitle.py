@@ -1,8 +1,6 @@
 
-import Tkinter
-from Tkinter import*
-window=Tk()
+import tkinter as tk
 
+window = tk.Tk()
 window.title("Hello!!")
-
-mainloop()
+window.mainloop()
