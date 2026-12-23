@@ -1,3 +1,14 @@
-# A-Tkinter-window-with-a-title
 
-First gui is a simple gui python example with the help of which if we push a button we can see a messagr
+# Hello Window - Simple Tkinter App  (awindowwithtitle.py)
+
+A minimal desktop application built with Python and Tkinter that displays a window with the title "Hello!!".
+
+## Features
+
+- Creates a basic GUI window
+- Sets a custom window title
+
+## Requirements
+
+- Python 3.x
+- Tkinter (included with most Python installations)
